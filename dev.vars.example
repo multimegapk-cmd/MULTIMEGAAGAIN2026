@@ -1,0 +1,11 @@
+# ==============================================================================
+# MULTI MEGA — Cloudflare Worker Secrets (.dev.vars.example)
+#
+# 1) Used automatically by Cloudflare's "Deploy to Cloudflare" Git button to
+#    prompt for your two required production secrets.
+# 2) For local desktop testing, copy to `.dev.vars` (`npx wrangler dev`).
+# NEVER commit `.dev.vars` or put real credentials in this example file.
+# ==============================================================================
+
+DATABASE_URL=
+SESSION_SECRET=

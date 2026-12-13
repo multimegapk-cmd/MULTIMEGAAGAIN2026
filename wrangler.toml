@@ -1,0 +1,35 @@
+name = "multi-mega-store"
+main = "cloudflare/worker.ts"
+compatibility_date = "2025-04-01"
+compatibility_flags = ["nodejs_compat"]
+
+[observability]
+enabled = true
+
+[build]
+command = "npm run build"
+
+[vars]
+# Default "postgres" stores validated product/banner images permanently in Neon PostgreSQL (zero credit card required).
+# Switch to "r2" only if you activate Cloudflare R2 billing and uncomment [[r2_buckets]] below.
+STORAGE_PROVIDER = "postgres"
+SEED_DEMO_PRODUCTS = "false"
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+run_worker_first = ["/api/*", "/media/*"]
+
+# Optional Cloudflare R2 media bucket (requires a credit card on file in Cloudflare Billing).
+# Keep commented out for 100% cardless Git / Deploy-to-Cloudflare deployments.
+# To upgrade to R2 later (10 GB free): create bucket `multimega-media`, uncomment below, and set STORAGE_PROVIDER = "r2".
+# [[r2_buckets]]
+# binding = "MEDIA_BUCKET"
+# bucket_name = "multimega-media"
+
+# Optional free Cloudflare Hyperdrive binding (if you create a Hyperdrive config for Neon pooling):
+# [[hyperdrive]]
+# binding = "HYPERDRIVE"
+# id = "YOUR_HYPERDRIVE_ID"
+# localConnectionString = "postgresql://USER:PASSWORD@ep-example.aws.neon.tech/neondb?sslmode=require"

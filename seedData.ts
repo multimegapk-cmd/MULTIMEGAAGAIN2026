@@ -1,0 +1,323 @@
+import type { StoreSettings } from '../src/types/store.ts';
+
+export const DEFAULT_STORE_SETTINGS: StoreSettings = {
+  storeName: 'MULTI MEGA',
+  tagline: 'Shop Smart • Live Better.',
+  storeDescription:
+    'A multi-category online shopping destination in Pakistan bringing together fashion, smart accessories, electronics, beauty, and home essentials.',
+  logoUrl: '',
+  faviconUrl: '',
+  primaryAccentColor: '#FF5A36',
+  accentHoverColor: '#E04826',
+  backgroundColor: '#FFFFFF',
+  secondaryBackgroundColor: '#F5F6F8',
+  textColor: '#111827',
+  secondaryTextColor: '#6B7280',
+  buttonColor: '#FF5A36',
+  announcementEnabled: true,
+  announcementText: 'WELCOME TO MULTI MEGA — SHOP SMART • LIVE BETTER.',
+  announcementBgColor: '#111827',
+  announcementTextColor: '#FFFFFF',
+  announcementLink: '/deals',
+  heroAutoRotate: true,
+  heroRotateSeconds: 6,
+  whatsappNumber:
+    (typeof process !== 'undefined' ? process.env?.STORE_WHATSAPP_DEFAULT : undefined) ||
+    '923000000000',
+  instagramUrl: '',
+  facebookUrl: '',
+  contactEmail: 'support@multimega.pk',
+  businessPhone: '',
+  businessAddress: 'Pakistan',
+  businessHours: 'Monday – Saturday, 10:00 AM – 8:00 PM PKT',
+  currencySymbol: 'Rs.',
+  currencyCode: 'PKR',
+  orderPrefix: 'MM',
+  shippingNote: 'Delivery charges and estimated timelines are confirmed upon order review.',
+  footerCopyright: `© ${new Date().getFullYear()} MULTI MEGA. All rights reserved.`,
+};
+
+export const INITIAL_CATEGORIES = [
+  {
+    name: 'Fashion & Clothing',
+    slug: 'fashion-clothing',
+    description: 'Everyday apparel, casual wear, and seasonal wardrobe staples.',
+    icon: 'Shirt',
+    sortOrder: 1,
+  },
+  {
+    name: 'Mobile Accessories',
+    slug: 'mobile-accessories',
+    description: 'Chargers, power banks, cases, cables, and audio gear.',
+    icon: 'Smartphone',
+    sortOrder: 2,
+  },
+  {
+    name: 'Electronics',
+    slug: 'electronics',
+    description: 'Practical gadgets, wireless audio, and smart home electronics.',
+    icon: 'Cpu',
+    sortOrder: 3,
+  },
+  {
+    name: 'Beauty & Cosmetics',
+    slug: 'beauty-cosmetics',
+    description: 'Skincare serums, personal care, and grooming essentials.',
+    icon: 'Sparkles',
+    sortOrder: 4,
+  },
+  {
+    name: "Men's Accessories",
+    slug: 'mens-accessories',
+    description: 'Classic watches, leather wallets, belts, and everyday carry.',
+    icon: 'Watch',
+    sortOrder: 5,
+  },
+  {
+    name: "Women's Accessories",
+    slug: 'womens-accessories',
+    description: 'Handbags, crossbody bags, eyewear, and jewelry pieces.',
+    icon: 'ShoppingBag',
+    sortOrder: 6,
+  },
+  {
+    name: 'Home & Lifestyle',
+    slug: 'home-lifestyle',
+    description: 'Desk organizers, drinkware, and thoughtful home living finds.',
+    icon: 'Home',
+    sortOrder: 7,
+  },
+  {
+    name: 'Home & Kitchen',
+    slug: 'home-kitchen',
+    description: 'Kitchen tools, storage containers, and daily utility items.',
+    icon: 'Utensils',
+    sortOrder: 8,
+  },
+  {
+    name: 'Other Products',
+    slug: 'other-products',
+    description: 'Curated multi-purpose finds and seasonal specials.',
+    icon: 'Package',
+    sortOrder: 9,
+  },
+];
+
+export const INITIAL_HERO_SLIDES = [
+  {
+    headline: 'EVERYDAY ESSENTIALS, UPGRADED',
+    description: 'Discover products that make everyday life better.',
+    imageUrl: '/src/assets/images/hero_everyday_essentials_1796723993757.jpg',
+    buttonText: 'Shop Now',
+    buttonLink: '/shop',
+    sortOrder: 1,
+  },
+  {
+    headline: 'SMART TECH, SMART PRICES',
+    description: 'Explore useful gadgets and technology accessories.',
+    imageUrl: '/src/assets/images/hero_smart_tech_1796723992210.jpg',
+    buttonText: 'Explore Tech',
+    buttonLink: '/category/electronics',
+    sortOrder: 2,
+  },
+  {
+    headline: 'TRENDING FINDS AT MULTI MEGA',
+    description: 'Discover popular fashion, beauty and lifestyle products.',
+    imageUrl: '/src/assets/images/hero_trending_finds_1796723992613.jpg',
+    buttonText: 'Browse Deals',
+    buttonLink: '/deals',
+    sortOrder: 3,
+  },
+];
+
+export const INITIAL_HOMEPAGE_SECTIONS = [
+  {
+    sectionKey: 'categories',
+    title: 'Shop by Category',
+    subtitle: 'Explore curated collections across nine everyday departments.',
+    sortOrder: 1,
+    maxItems: 9,
+  },
+  {
+    sectionKey: 'flash_deals',
+    title: 'Active Deals & Offers',
+    subtitle: 'Limited-time promotional pricing across selected items.',
+    sortOrder: 2,
+    maxItems: 4,
+  },
+  {
+    sectionKey: 'featured',
+    title: 'Featured Products',
+    subtitle: 'Handpicked customer favorites and multi-category essentials.',
+    sortOrder: 3,
+    maxItems: 4,
+  },
+  {
+    sectionKey: 'best_sellers',
+    title: 'Best Sellers',
+    subtitle: 'Popular choices ordered most frequently across Pakistan.',
+    sortOrder: 4,
+    maxItems: 4,
+  },
+  {
+    sectionKey: 'new_arrivals',
+    title: 'New Arrivals',
+    subtitle: 'Recently added products in the MULTI MEGA catalogue.',
+    sortOrder: 5,
+    maxItems: 4,
+  },
+  {
+    sectionKey: 'why_shop',
+    title: 'Why Shop With Us',
+    subtitle: 'Built for straightforward, convenient shopping across Pakistan.',
+    sortOrder: 6,
+    maxItems: 4,
+  },
+];
+
+export const INITIAL_PROMOTIONAL_BANNERS = [
+  {
+    title: 'Order Directly via WhatsApp',
+    description:
+      'Prefer quick confirmation? Add items to your bag or click Order Now on any product to send your request straight to our team.',
+    imageUrl: '/src/assets/images/hero_smart_tech_1796723992210.jpg',
+    buttonText: 'Explore All Products',
+    buttonLink: '/shop',
+    position: 'mid-page',
+    backgroundColor: '#F5F6F8',
+    textColor: '#111827',
+    sortOrder: 1,
+  },
+];
+
+export const INITIAL_WEBSITE_PAGES = [
+  {
+    slug: 'about-us',
+    title: 'About Us',
+    content: `MULTI MEGA is an online multi-category shopping store serving customers across Pakistan.\n\nOur tagline — Shop Smart • Live Better. — reflects our focus on practical everyday essentials, mobile accessories, electronics, fashion, beauty, and home & lifestyle items in one organized storefront.\n\nYou can edit this page anytime from the Admin Dashboard under Policies & Pages.`,
+    showInFooter: true,
+  },
+  {
+    slug: 'contact-us',
+    title: 'Contact Us',
+    content: `Need help with a product question or an existing order?\n\nReach our team through WhatsApp, email, or the contact details listed on this page. All contact channels can be updated directly from the Admin Dashboard.`,
+    showInFooter: true,
+  },
+  {
+    slug: 'privacy-policy',
+    title: 'Privacy Policy',
+    content: `MULTI MEGA collects only the information needed to respond to your inquiries and process submitted orders (such as your name, phone number, city, and delivery address).\n\nWe do not sell or publicly expose customer contact details. Please update this template with your complete legal business privacy policy from the Admin Dashboard.`,
+    showInFooter: true,
+  },
+  {
+    slug: 'terms-and-conditions',
+    title: 'Terms and Conditions',
+    content: `By browsing MULTI MEGA or submitting an order request via the website or WhatsApp, you agree to provide accurate contact and delivery information.\n\nProduct availability and pricing are subject to confirmation at the time an order is reviewed by our team. Customize these terms in the Admin Dashboard under Policies & Pages.`,
+    showInFooter: true,
+  },
+  {
+    slug: 'return-and-refund-policy',
+    title: 'Return and Refund Policy',
+    content: `Please review your item details carefully before confirming your order. Return, exchange, and inspection terms are shared clearly by our customer support team when your order is confirmed.\n\nEdit this section in the Admin Dashboard to specify your exact store return window, eligibility rules, and exchange steps.`,
+    showInFooter: true,
+  },
+  {
+    slug: 'shipping-information',
+    title: 'Shipping Information',
+    content: `Orders placed on MULTI MEGA can be confirmed via WhatsApp or website order submission.\n\nShipping coverage, courier fees, and estimated dispatch schedules are confirmed based on your city and item selection. Customize this page in the Admin Dashboard with your courier partners and fee structure.`,
+    showInFooter: true,
+  },
+];
+
+export const OPTIONAL_DEMO_PRODUCTS = [
+  {
+    name: 'Sample Wireless Earbuds Pro',
+    slug: 'sample-wireless-earbuds-pro',
+    description:
+      'Demonstration product: Compact matte true wireless earbuds with charging case, clear call audio, and balanced everyday listening. Edit or delete this sample item from the Admin Dashboard.',
+    sellingPrice: 3499,
+    originalPrice: 4499,
+    mainImage: '/src/assets/images/product_wireless_earbuds_1796723992407.jpg',
+    catSlug: 'electronics',
+    stock: 18,
+    sizes: [] as string[],
+    colors: ['Pearl White', 'Matte Black'],
+    featured: true,
+    bestSeller: true,
+  },
+  {
+    name: 'Sample Classic Leather Strap Watch',
+    slug: 'sample-classic-leather-strap-watch',
+    description:
+      'Demonstration product: Minimalist brushed stainless steel dial paired with a stitched cognac leather strap. Edit or replace with your own inventory in the Admin Dashboard.',
+    sellingPrice: 4999,
+    originalPrice: 6200,
+    mainImage: '/src/assets/images/product_leather_watch_1796723992254.jpg',
+    catSlug: 'mens-accessories',
+    stock: 12,
+    sizes: ['40mm'],
+    colors: ['Cognac Tan', 'Espresso Brown'],
+    featured: true,
+    bestSeller: true,
+  },
+  {
+    name: 'Sample Hydrating Facial Serum',
+    slug: 'sample-hydrating-facial-serum',
+    description:
+      'Demonstration product: Lightweight frosted amber dropper bottle formulated for daily skincare routines. Replace with your verified cosmetics catalog in Admin.',
+    sellingPrice: 1850,
+    originalPrice: 2250,
+    mainImage: '/src/assets/images/product_skincare_serum_1796723992050.jpg',
+    catSlug: 'beauty-cosmetics',
+    stock: 25,
+    sizes: ['30ml', '50ml'],
+    colors: [],
+    featured: true,
+    bestSeller: false,
+  },
+  {
+    name: 'Sample Fast-Charge 20000mAh Power Bank',
+    slug: 'sample-fast-charge-power-bank',
+    description:
+      'Demonstration product: Dual-output compact power bank with digital percentage readout for daily mobile charging.',
+    sellingPrice: 3999,
+    originalPrice: null as number | null,
+    mainImage: '/assets/samples/power-bank.svg',
+    catSlug: 'mobile-accessories',
+    stock: 20,
+    sizes: [],
+    colors: ['Graphite', 'Silver'],
+    featured: false,
+    bestSeller: true,
+  },
+  {
+    name: 'Sample Structured Leather Crossbody Bag',
+    slug: 'sample-structured-crossbody-bag',
+    description:
+      'Demonstration product: Everyday structured crossbody bag with adjustable strap and minimalist brass clasp.',
+    sellingPrice: 4299,
+    originalPrice: 5200,
+    mainImage: '/assets/samples/crossbody-bag.svg',
+    catSlug: 'womens-accessories',
+    stock: 10,
+    sizes: ['One Size'],
+    colors: ['Camel', 'Black'],
+    featured: true,
+    bestSeller: false,
+  },
+  {
+    name: 'Sample Insulated Travel Flask 750ml',
+    slug: 'sample-insulated-travel-flask',
+    description:
+      'Demonstration product: Double-wall stainless steel insulated bottle designed for desk, commute, and kitchen use.',
+    sellingPrice: 1650,
+    originalPrice: null as number | null,
+    mainImage: '/assets/samples/insulated-flask.svg',
+    catSlug: 'home-kitchen',
+    stock: 30,
+    sizes: ['500ml', '750ml'],
+    colors: ['Chalk White', 'Charcoal'],
+    featured: false,
+    bestSeller: true,
+  },
+];
